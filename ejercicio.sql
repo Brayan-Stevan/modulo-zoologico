@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 16-09-2025 a las 00:12:17
+-- Tiempo de generación: 16-09-2025 a las 23:58:07
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -115,8 +115,7 @@ CREATE TABLE `visita` (
 INSERT INTO `visita` (`id_visita`, `documento_visita`, `nombre_visita`, `sexo`, `telefono`, `fecha_visita`, `id_tipo_boleta`, `doc_func`) VALUES
 (5, 1006453453, 'Juan Perez', 'Masculino', '3212423423', '2025-09-14 19:18:16', 1, 1005411567),
 (6, 1002334533, 'JOSE LUIS', 'Masculino', '3224232434', '2025-09-15 18:00:00', 1, 1005411567),
-(7, 1003245344, 'DIDIER REYES', 'Masculino', '3214356776', '2025-10-14 15:00:00', 1, 1005411567),
-(8, 1002334533, 'Juan Perez', 'Masculino', '3212423423', '2025-09-15 16:03:07', 1, 1005411567);
+(7, 1003245344, 'DIDIER REYES', 'Masculino', '3214356776', '2025-10-14 15:00:00', 1, 1005411567);
 
 --
 -- Índices para tablas volcadas
